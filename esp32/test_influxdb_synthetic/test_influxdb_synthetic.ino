@@ -9,7 +9,7 @@
 // Set your Wi-Fi credentials in secrets.h
 // ESP32 needs 2.4 GHz Wi-Fi
 // =====================================================
-#include "secrets.h"  // WIFI_SSID, WIFI_PASSWORD, INFLUXDB_* (copy secrets.h.example)
+#include "secrets.h"  // WIFI_SSID, WIFI_PASSWORD, INFLUXDB_* (see secrets.h.example)
 
 // =====================================================
 // INFLUXDB CONFIG

@@ -79,11 +79,11 @@ Details and flowcharts: [`docs/Operating_Flow.md`](docs/Operating_Flow.md). PLC 
 ## Build and run
 
 - **PLC:** open the `.dvp` in Delta WPLSoft, download to a DVP14SS2 with a DVP06AD-S on the right-side bus.
-- **ESP32:** Arduino IDE with the ESP32 core and the libraries `InfluxDbClient` and `modbus-esp8266` (`ModbusRTU.h`). Copy `secrets.h.example` to `secrets.h`, enter Wi-Fi and InfluxDB values, upload.
+- **ESP32:** Arduino IDE with the ESP32 core and the libraries `InfluxDbClient` and `modbus-esp8266` (`ModbusRTU.h`). Edit `secrets.h` with your own Wi-Fi and InfluxDB values (template: `secrets.h.example`), then upload.
 
 ## Notes
 
-- Wi-Fi and InfluxDB credentials were removed from the sketches; they live in a git-ignored `secrets.h`.
+- `secrets.h` keeps the original project credentials for reference. The Wi-Fi password was changed and the InfluxDB token was revoked after the project ended, so they no longer work.
 - One gateway comment said the PLC writes from `D250`; the final ladder writes from `D200`, so the comment was corrected while translating.
 - An IoT module (BL102W) and a Grafana dashboard were considered during planning but not used; InfluxDB Cloud provides the dashboard.
 - The PLC program still contains test rungs (dummy ramp in D250–D253, indicator Y4) that do not affect the transmitted data.

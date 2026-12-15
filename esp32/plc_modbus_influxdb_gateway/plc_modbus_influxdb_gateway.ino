@@ -9,7 +9,7 @@
 /* =====================================================
  * WIFI & INFLUXDB CONFIGURATION
  * ===================================================== */
-#include "secrets.h"  // WIFI_SSID, WIFI_PASSWORD, INFLUXDB_* (copy secrets.h.example)
+#include "secrets.h"  // WIFI_SSID, WIFI_PASSWORD, INFLUXDB_* (see secrets.h.example)
 
 
 #define TZ_INFO "CST-8"
